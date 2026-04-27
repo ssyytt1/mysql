@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(java -version)",
+      "Bash(mvn -version)",
+      "Bash(mysql --version)",
+      "Bash(brew list *)",
+      "Bash(brew services *)",
+      "Bash(mysql -u root -e \"SELECT 1\")",
+      "Bash(mysql -u root -e \"SELECT 1 AS test;\")",
+      "Bash(brew install *)",
+      "Bash(mysql *)",
+      "Bash(mkdir -p message-wall)",
+      "Bash(mvn archetype:generate -DgroupId=com.example -DartifactId=message-wall -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false)",
+      "Bash(rm -rf /Users/syt/codewrite/mysql/message-wall)",
+      "Bash(mkdir -p /Users/syt/codewrite/mysql/message-wall/src/main/java/com/example/messagewall)",
+      "Bash(mkdir -p /Users/syt/codewrite/mysql/message-wall/src/main/resources/templates)",
+      "Bash(mkdir -p /Users/syt/codewrite/mysql/message-wall/src/main/resources/static)",
+      "Bash(mvn spring-boot:run)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8080/)",
+      "Bash(curl -s http://localhost:8080/)",
+      "Bash(curl -s -X POST -d \"content=Hello from curl!\" http://localhost:8080/messages -o /dev/null -w \"%{http_code}\")",
+      "Read(//opt/homebrew/etc/**)",
+      "Bash(kill 20934 *)"
+    ]
+  }
+}
